@@ -1,23 +1,19 @@
 # ========================================================================================
-# Adama Science and Technology University
-# Department of Engineering
-# Course: Introduction to Computing(1101)
-# Python Individual Assignment
-# Combined Program: Question 1 & Question 2
-# ========================================================================================
-# NAME            : MOHAMMED NASIR HABIB
-# ID NUMBER       : UGR/40078/18
-# SECTION         : 57
-# SUBMITTED TO    : INSTRUCTOR YARED DABA TESFAYE
-# ========================================================================================
 # Program Name    : Country & Their Capitals and Student CGPA
 # Purpose         : Manage country-capital data and store student CGPA
 # Language        : Python 3
 # Concepts Used   : Dictionary and File Handling
 # ========================================================================================
+# PROJECT DESCRIPTION
+# ========================================================================================
+# A menu-driven Python 3 console application combining two interactive management tools:
+#   - Countries & Capitals: Stores country-capital pairs in a dictionary for quick lookup
+#     and saves all entries to an external text file (`country.txt`).
+#   - Student CGPA Manager: Manages student records in a dictionary, supporting formatted
+#     display, validated CGPA additions (0.0 - 4.0), and record removal.
+# Built using Python dictionaries, file handling, loops, and input validation.
 
-
-# ===================== QUESTION 1 FUNCTION =====================
+# ===================== FUNCTION =====================
 def question_1():
     # Create empty dictionary to store country and capital
     countris_capital = {}
